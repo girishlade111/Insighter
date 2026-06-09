@@ -1,6 +1,17 @@
 import type { Metadata } from "next";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
+  subsets: ["latin"],
+});
 
 export const metadata: Metadata = {
   title: "Straighter - Consulting Firm Template",
@@ -25,19 +36,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      {/* Preload the local custom font for better LCP */}
-      <link
-        rel="preload"
-        href="/fonts/flighty/FlightyRegular-vm7zA.ttf"
-        as="font"
-        type="font/ttf"
-        crossOrigin="anonymous"
-      />
-      <body className="antialiased bg-[#F9FAFA] text-[#1C1C1C]">
+      <body
+        className={`${inter.variable} ${playfair.variable} antialiased bg-[#F9FAFA] text-[#1C1C1C]`}
+      >
         {children}
         <Toaster />
       </body>
     </html>
   );
 }
-
