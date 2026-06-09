@@ -180,11 +180,13 @@ export default function Footer() {
                   href="https://ladestack.in"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#999] text-sm hover:text-[#EBDA26] transition-colors"
+                  className="text-[#999] text-sm hover:text-[#EBDA26] transition-colors flex items-center gap-1"
                 >
-                  ladestack.in
+                  <span>ladestack.in</span>
+                  <ArrowUpRight size={14} className="opacity-70" />
                 </a>
               </li>
+
 
             </ul>
             <div className="flex items-center gap-3">
