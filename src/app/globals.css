@@ -84,9 +84,27 @@
   --sidebar-ring: #EBDA26;
 }
 
+@font-face {
+  font-family: "Flighty";
+  src: url("/fonts/flighty/FlightyRegular-vm7zA.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+  html,
+  body,
+  #__next {
+    font-family: "Flighty", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, Helvetica, Arial, sans-serif;
+  }
+  /* Force UI libraries/components to inherit typography */
+  * {
+    font-family: inherit;
   }
   body {
     @apply bg-background text-foreground;
@@ -112,3 +130,4 @@
 html {
   scroll-behavior: smooth;
 }
+
