@@ -97,6 +97,21 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${playfair.variable} antialiased bg-[#F9FAFA] text-[#1C1C1C]`}
       >
+        <Script
+          id="schema-org"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: siteName,
+              url: siteUrl,
+              logo: `${siteUrl}/logo.svg`,
+              description: siteDescription,
+              foundingDate: "2024",
+            }),
+          }}
+        />
         {children}
         <Toaster />
       </body>

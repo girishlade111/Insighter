@@ -34,11 +34,28 @@ const footerNav = {
 };
 
 const socialLinks = [
-  { icon: Facebook, href: "#", label: "Facebook" },
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Youtube, href: "#", label: "YouTube" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  {
+    icon: Instagram,
+    href: "https://www.instagram.com/girish_lade_/",
+    label: "Instagram",
+  },
+  {
+    icon: Linkedin,
+    href: "https://www.linkedin.com/in/girish-lade-075bba201/",
+    label: "LinkedIn",
+  },
+  {
+    icon: Github,
+    href: "https://github.com/girishlade111",
+    label: "GitHub",
+  },
+  {
+    icon: Codepen,
+    href: "https://codepen.io/Girish-Lade-the-looper",
+    label: "Codepen",
+  },
 ];
+
 
 export default function Footer() {
   return (
