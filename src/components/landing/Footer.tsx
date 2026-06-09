@@ -57,7 +57,9 @@ const socialLinks = [
 ];
 
 
+
 export default function Footer() {
+
   return (
     <footer className="bg-[#1C1C1C] pt-16 lg:pt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -186,9 +188,8 @@ export default function Footer() {
                   <ArrowUpRight size={14} className="opacity-70" />
                 </a>
               </li>
-
-
             </ul>
+
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
                 <a
