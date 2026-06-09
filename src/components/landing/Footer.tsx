@@ -169,20 +169,23 @@ export default function Footer() {
             <ul className="space-y-3 mb-6">
               <li>
                 <a
-                  href="mailto:hello@straighter.io"
+                  href="mailto:admin@ladestack.in"
                   className="text-[#999] text-sm hover:text-[#EBDA26] transition-colors"
                 >
-                  hello@straighter.io
+                  admin@ladestack.in
                 </a>
               </li>
               <li>
                 <a
-                  href="tel:+1234567890"
+                  href="https://ladestack.in"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-[#999] text-sm hover:text-[#EBDA26] transition-colors"
                 >
-                  +1 (234) 567-890
+                  ladestack.in
                 </a>
               </li>
+
             </ul>
             <div className="flex items-center gap-3">
               {socialLinks.map((social) => (
