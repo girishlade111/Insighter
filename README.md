@@ -143,3 +143,35 @@ flowchart TD
   U[User Browser] -->|HTTPS/HTTP| C[Caddy Reverse Proxy]
   C --> N[Next.js Server (App Router)]
   N --> L1[Landing UI Sections]
+  L1 -->|React props/state| UI[shadcn/ui Components]
+  L1 -->|Animations| FM[Framer Motion]
+  N --> A[API Routes (Next.js)]
+  A --> P[Prisma Client]
+  P --> DB[(SQLite Database: db/custom.db)]
+  N --> S[Static Assets (public/)]
+```
+
+---
+
+## 📌 Notes / Development Tips
+
+- If you change database schema:
+  - update `prisma/schema.prisma`
+  - run `npm run db:generate`
+  - run `npm run db:push` (or migrate workflow)
+
+---
+
+## 📝 Scripts
+
+From `package.json`:
+
+- `npm run dev` — start Next dev server
+- `npm run build` — build + prepare standalone output
+- `npm run start` — run production server from standalone build
+- `npm run lint` — ESLint
+- `npm run db:push` — Prisma push
+- `npm run db:generate` — Prisma generate
+- `npm run db:migrate` — Prisma migrate dev
+- `npm run db:reset` — Prisma migrate reset
+
