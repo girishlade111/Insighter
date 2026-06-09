@@ -2,12 +2,13 @@
 
 import { motion } from "framer-motion";
 import {
-  Facebook,
   Instagram,
-  Youtube,
   Linkedin,
+  Github,
+  Codepen,
   ArrowUpRight,
 } from "lucide-react";
+
 
 const footerNav = {
   pages: [
