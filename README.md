@@ -143,3 +143,7 @@ flowchart TD
   U[User Browser] -->|HTTPS/HTTP| C[Caddy Reverse Proxy]
   C --> N[Next.js Server (App Router)]
   N --> L1[Landing UI Sections]
+
+---
+
+**Built by Girish Lade** — [ladestack.in](https://ladestack.in)
